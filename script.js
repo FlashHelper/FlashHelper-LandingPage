@@ -122,6 +122,7 @@ const translations = {
       "Gắn kết sinh viên qua những hành động tử tế nhỏ bé.",
     "footer.backToTop": "Về đầu trang ↑",
     "footer.copyright": "Dự án sinh viên.",
+    "footer.deleteAccount": "Xóa tài khoản", "footer.privacy": "Quyền riêng tư", "footer.support": "Hỗ trợ",
 
     "images.home": "Giao diện trang chủ FlashHelper",
     "images.createRequest": "Màn hình tạo yêu cầu hỗ trợ trên FlashHelper",
@@ -245,6 +246,7 @@ const translations = {
       "Bringing students closer through small acts of kindness.",
     "footer.backToTop": "Back to top ↑",
     "footer.copyright": "Student project.",
+    "footer.deleteAccount": "Delete account", "footer.privacy": "Privacy Policy", "footer.support": "Support",
 
     "images.home": "FlashHelper home screen",
     "images.createRequest": "FlashHelper support request creation screen",

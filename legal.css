@@ -1,0 +1,23 @@
+.legal-header { border-bottom: 1px solid var(--border); background: var(--white); }
+.legal-nav { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding-top: 1.3rem; padding-bottom: 1.3rem; flex-wrap: wrap; }
+.legal-links { display: flex; flex-wrap: wrap; gap: 1.1rem; font-size: .9rem; font-weight: 600; }
+.legal-links a:hover, .legal-main a { color: var(--blue-dark); text-decoration: underline; text-underline-offset: .2rem; }
+.legal-main { max-width: 900px; margin: 0 auto; padding: 4rem 1.4rem; line-height: 1.8; }
+.legal-main h1 { color: var(--navy); font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.25; margin-bottom: 1rem; letter-spacing: -.04em; }
+.legal-main h2 { color: var(--navy); font-size: 1.4rem; margin-top: 2.4rem; margin-bottom: .7rem; }
+.legal-main p, .legal-main li { margin-bottom: .9rem; }
+.legal-main ul, .legal-main ol { padding-left: 1.5rem; }
+.legal-kicker { color: var(--blue-dark); font-weight: 700; text-transform: uppercase; font-size: .8rem; letter-spacing: .1em; }
+.legal-intro { color: var(--muted); font-size: 1.1rem; }
+.legal-panel { padding: 1.4rem; background: var(--surface); border: 1px solid var(--border); border-radius: 1rem; margin: 1.5rem 0; }
+.legal-panel h2 { margin-top: 0; }
+.legal-contact { display: inline-block; font-weight: 700; overflow-wrap: anywhere; }
+.legal-table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+.legal-table th, .legal-table td { border-bottom: 1px solid var(--border); padding: 1rem .7rem; text-align: left; vertical-align: top; }
+.legal-table th { color: var(--navy); background: var(--surface); }
+.legal-table-wrap { overflow-x: auto; }
+.legal-footer { border-top: 1px solid var(--border); padding: 1.5rem; text-align: center; color: var(--muted); }
+.legal-footer a { margin: 0 .5rem; }
+a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 4px; border-radius: 3px; }
+[hidden] { display: none !important; }
+@media (max-width: 600px) { .legal-main { padding-top: 2.5rem; } .legal-links { gap: .75rem; font-size: .8rem; } .legal-table th, .legal-table td { padding: .7rem .4rem; } }

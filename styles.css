@@ -1954,3 +1954,7 @@ button {
     translate: none;
   }
 }
+
+/* Public privacy, account deletion and support navigation. */
+.footer .legal-links { display: flex; flex-wrap: wrap; gap: 1.1rem; margin-top: 1.25rem; font-size: .9rem; }
+.footer .legal-links a:hover { text-decoration: underline; text-underline-offset: .2rem; }
