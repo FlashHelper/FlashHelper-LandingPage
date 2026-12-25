@@ -1958,3 +1958,16 @@ button {
 /* Public privacy, account deletion and support navigation. */
 .footer .legal-links { display: flex; flex-wrap: wrap; gap: 1.1rem; margin-top: 1.25rem; font-size: .9rem; }
 .footer .legal-links a:hover { text-decoration: underline; text-underline-offset: .2rem; }
+
+/* Install, FAQ, feedback */
+[hidden] { display: none !important; }
+.install-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-top: 36px; }
+.faq-wrap { max-width: 820px; }
+.faq-item { border-bottom: 1px solid var(--border); padding: 16px 0; }
+.faq-item summary { cursor: pointer; font-weight: 700; }
+.faq-item p, .feedback-box p, .install-grid p { color: var(--muted); line-height: 1.7; }
+.feedback-box { margin-top: 44px; padding: 28px; border-radius: 20px; background: var(--surface); }
+.feedback-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+@media (max-width: 900px) { .install-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) { .install-grid { grid-template-columns: 1fr; } }
+@media (min-width: 901px) and (max-width: 1250px) { .nav-links { gap: 16px; font-size: 14px; } }
