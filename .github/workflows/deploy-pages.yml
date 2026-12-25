@@ -50,7 +50,7 @@ jobs:
       - name: Prepare static files
         run: |
           mkdir -p "$RUNNER_TEMP/flashhelper-site"
-          cp -R index.html styles.css script.js legal.css legal.js public-config.js assets delete-account privacy-policy support "$RUNNER_TEMP/flashhelper-site/"
+          cp -R index.html styles.css script.js release.js apply-release.js favicon.ico legal.css legal.js public-config.js assets delete-account privacy-policy support "$RUNNER_TEMP/flashhelper-site/"
 
       - name: Upload site
         uses: actions/upload-pages-artifact@v4
